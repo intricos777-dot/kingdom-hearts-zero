@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 #include "crafting/moogle_stall.h"
 #include <nlohmann/json.hpp>
 #include <fstream>

@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Kingdom Hearts 0: Door to Darkness — Game Design Document
 
 **Project:** kingdom-hearts-zero  

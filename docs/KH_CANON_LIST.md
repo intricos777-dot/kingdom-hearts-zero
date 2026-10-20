@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Kingdom Hearts Canon List
 
 This document tracks every major Kingdom Hearts title, platform release, system/port, and non-game media in canonical order by internal timeline. Use it as the master lore reference for `Kingdom Hearts 0: Door to Darkness` and the wider `kingdom-hearts-zero` project.

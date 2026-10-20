@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # NEW LORE — The Charter of Zero
 
 > **Directive:** all remakes are grounded in the original games' lore and stories.

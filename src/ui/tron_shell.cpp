@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 #include "ui/tron_shell.h"
 #include <SDL2/SDL.h>
 #include <cstdio>

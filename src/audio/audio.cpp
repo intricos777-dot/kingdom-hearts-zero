@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 #include "audio/audio.h"
 #include <SDL2/SDL_mixer.h>
 #include <nlohmann/json.hpp>
