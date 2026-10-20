@@ -13,8 +13,8 @@
 // The engine never reads a wall clock here - hosts feed tick_atb(dt).
 
 namespace {
-const char* KEYB = "/home/sin/Projects/games/kingdom-hearts-zero/data/combat/keyblades.json";
-const char* MATS = "/home/sin/Projects/games/kingdom-hearts-zero/data/crafting/material_catalog.json";
+const char* KEYB = "/home/livings/Projects/games/kingdom-hearts-zero/data/combat/keyblades.json";
+const char* MATS = "/home/livings/Projects/games/kingdom-hearts-zero/data/crafting/material_catalog.json";
 
 khz::EnemyDef foe(const char* id, const char* element, uint32_t hp,
                   uint32_t str = 0, uint32_t stagger = 60) {
