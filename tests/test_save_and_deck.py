@@ -5,7 +5,9 @@
 import os, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
-REPO = Path("/home/livings/Projects/games/kingdom-hearts-zero")
+REPO = Path(__file__).resolve().parent.parent
+# engine checkout: sibling by default, override with TE_ENGINE_DIR
+TE_ENGINE_DIR = os.environ.get("TE_ENGINE_DIR", str(REPO.parent / "twilight-elysium"))
 BIN = REPO / "build/kh-door"
 
 
