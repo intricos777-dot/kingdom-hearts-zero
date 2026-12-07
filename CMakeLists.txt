@@ -13,7 +13,12 @@ pkg_check_modules(SDL2_mixer REQUIRED IMPORTED_TARGET SDL2_mixer)
 find_package(OpenGL REQUIRED)
 
 # Built entirely off the Twilight Elysium engine
-add_subdirectory(/home/livings/Projects/games/twilight-elysium ${CMAKE_BINARY_DIR}/twilight-elysium)
+# Engine dependency: sibling checkout by default, override with -DTE_ENGINE_DIR=<path>
+set(TE_ENGINE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../twilight-elysium" CACHE PATH "Path to the twilight-elysium engine checkout")
+if(NOT EXISTS "${TE_ENGINE_DIR}/CMakeLists.txt")
+    message(FATAL_ERROR "twilight-elysium not found at ${TE_ENGINE_DIR}. Clone it as a sibling directory or pass -DTE_ENGINE_DIR=<path>.")
+endif()
+add_subdirectory(${TE_ENGINE_DIR} ${CMAKE_BINARY_DIR}/twilight-elysium)
 
 # World-synced command deck UI (terminal)
 add_library(khz-ui STATIC
