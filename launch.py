@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, os, sys, time
+import json, os, sys, time, subprocess
 os.chdir("/home/sin/Projects/kingdom-hearts-zero")
 
 # Load intro screen
@@ -45,6 +45,15 @@ print("Quests loaded:", quest_count)
 print()
 print("Game ready. Press Ctrl+C to exit.")
 print()
+
+
+# Attempt to launch world renderer
+binary = "/home/sin/Projects/twilight-elysium/build/te-sdl2-world"
+if os.path.exists(binary):
+    print("Launching world renderer...")
+    subprocess.run([binary], check=False)
+else:
+    print("Renderer not available. Data loaded successfully.")
 
 try:
     while True:
