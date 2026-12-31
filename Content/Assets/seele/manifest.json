@@ -1,0 +1,13 @@
+{
+  "game": "kingdom-hearts-zero",
+  "assets": {
+    "characters": "/home/sin/Projects/kingdom-hearts-zero/characters",
+    "worlds": "/home/sin/Projects/kingdom-hearts-zero/worlds",
+    "npcs": "/home/sin/Projects/kingdom-hearts-zero/npcs",
+    "quests": "/home/sin/Projects/kingdom-hearts-zero/quests",
+    "screens": "/home/sin/Projects/kingdom-hearts-zero/screens"
+  },
+  "models": [],
+  "textures": [],
+  "levels": []
+}
