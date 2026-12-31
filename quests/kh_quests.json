@@ -1,0 +1,105 @@
+{
+  "game": "Kingdom Hearts Zero",
+  "canon": "Expanded Canon - Based on provided lore",
+  "quests": [
+    {
+      "id": "destiny_islands_opening",
+      "title": "The Beginning",
+      "type": "story",
+      "world": "destiny_islands",
+      "description": "Sora, Riku, and Kairi share a day on Destiny Islands. The night brings the Heartless and the door to darkness. Sora receives the Keyblade.",
+      "objectives": ["Build raft with Riku and Kairi", "Survive the Heartless invasion", "Receive the Keyblade", "Escape to Traverse Town"],
+      "rewards": ["Kingdom Key", "First Keyblade"],
+      "npcs": ["sora", "riku", "kairi"],
+      "boss": null
+    },
+    {
+      "id": "traverse_town_arrival",
+      "title": "A New World",
+      "type": "story",
+      "world": "traverse_town",
+      "description": "Sora arrives in Traverse Town. Meets Donald and Goofy. Learns of the disappearing worlds.",
+      "objectives": ["Meet Donald and Goofy", "Learn about the Keyblade", "Find Leon and the others", "Defeat the Heartless in Traverse Town"],
+      "rewards": ["Kh Pouch", "Traverse Town Map"],
+      "npcs": ["donald", "goofy", "leon", "aerith", "yuffie", "cid"],
+      "boss": null
+    },
+    {
+      "id": "olympus_coliseum_trials",
+      "title": "Hero of the Coliseum",
+      "type": "side",
+      "world": "olympus_coliseum",
+      "description": "Sora trains in the Coliseum. Proves himself as a hero.",
+      "objectives": ["Complete the Coliseum trials", "Defeat Phil's training course", "Win the tournament"],
+      "rewards": ["Olympus Stone", "Hero's Crest"],
+      "npcs": ["hercules", "phil"],
+      "boss": null
+    },
+    {
+      "id": "agrabah_adventure",
+      "title": "The Lamp and the Key",
+      "type": "story",
+      "world": "agrabah",
+      "description": "Sora visits Agrabah. Helps Aladdin rescue Jasmine from Jafar.",
+      "objectives": ["Meet Aladdin", "Rescue Jasmine from Jafar", "Defeat Jafar in his genie form"],
+      "rewards": ["Three Wishes Keyblade", "Genie Summon"],
+      "npcs": ["aladdin", "jasmine", "genie"],
+      "boss": "jafar"
+    },
+    {
+      "id": "hollow_bastion_climax",
+      "title": "The Heart of Darkness",
+      "type": "story",
+      "world": "hollow_bastion",
+      "description": "Sora confronts Maleficent and Riku. The truth about Kairi's heart is revealed.",
+      "objectives": ["Infiltrate Hollow Bastion", "Confront Maleficent", "Face Riku", "Restore Kairi's heart"],
+      "rewards": ["Oblivion Keyblade", "Kairi's Heart Restored"],
+      "npcs": ["maleficent", "riku", "kairi"],
+      "boss": "maleficent"
+    },
+    {
+      "id": "twilight_town_mystery",
+      "title": "Summer Days",
+      "type": "story",
+      "world": "twilight_town",
+      "description": "Roxas lives his summer days in Twilight Town. The truth about his existence as Sora's Nobody is revealed.",
+      "objectives": ["Live Roxas's summer days", "Discover the truth about Roxas", "Face Axel and Xion", "Merge with Sora"],
+      "rewards": ["Roxas's Memories", "Dual Wielding"],
+      "npcs": ["roxas", "axel", "xion", "hayner", "pence", "olette"],
+      "boss": "axel"
+    },
+    {
+      "id": "world_that_never_was_final",
+      "title": "The Final Battle",
+      "type": "story",
+      "world": "world_that_never_was",
+      "description": "Sora and Riku storm the World That Never Was. Confront Xemnas and the Organization.",
+      "objectives": ["Storm the World That Never Was", "Defeat Organization XIII members", "Confront Xemnas", "Save all worlds"],
+      "rewards": ["Kingdom Key D", "World Restoration"],
+      "npcs": ["xehanort", "xemnas", "axel", "riku"],
+      "boss": "xemnas"
+    },
+    {
+      "id": "end_of_world_finale",
+      "title": "End of the World",
+      "type": "final",
+      "world": "end_of_world",
+      "description": "The final confrontation at the End of the World. Sora faces Ansem and seals the door to darkness.",
+      "objectives": ["Reach the End of the World", "Defeat Ansem", "Seal the door to darkness", "Restore the worlds"],
+      "rewards": ["Sealed Door", "Restored Worlds", "True Ending"],
+      "npcs": ["ansem", "xehanort", "sora", "riku", "kairi"],
+      "boss": "ansem"
+    },
+    {
+      "id": "zero_wing_hidden_quest",
+      "title": "Zero Wing: The Hidden Truth",
+      "type": "hidden",
+      "world": "world_that_never_was",
+      "description": "A hidden questline revealing the Zero Wing connection. Based on the expanded canon. The true nature of the Heartless and Nobodies is tied to the Zero Wing incident.",
+      "objectives": ["Discover the Zero Wing data", "Uncover the truth about the Heartless origin", "Face the Zero Wing boss", "Seal the Zero Wing dimension"],
+      "rewards": ["Zero Wing Keyblade", "Truth Revealed"],
+      "npcs": ["xehanort", "ansem", "sora"],
+      "boss": "zero_wing_entity"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "victory",
+  "title": "VICTORY",
+  "subtitle": "You have completed KINGDOM HEARTS",
+  "background_color": [
+    0,
+    0,
+    40
+  ],
+  "accent_color": [
+    255,
+    215,
+    0
+  ],
+  "message": "The world has been saved. Thank you for playing.",
+  "credits": [
+    "Twilight Elysium Engine",
+    "KINGDOM HEARTS Development Team",
+    "AI NPC System: 13,500 reactive characters",
+    "World Generation: Procedural + Hand-crafted",
+    "Special Thanks: You, the player"
+  ],
+  "music": "victory_theme",
+  "animation": "fade_in",
+  "duration_ms": 5000
+}

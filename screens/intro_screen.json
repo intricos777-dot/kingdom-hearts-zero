@@ -1,0 +1,26 @@
+{
+  "type": "intro",
+  "title": "KINGDOM HEARTS",
+  "subtitle": "Zero",
+  "background_color": [
+    0,
+    0,
+    40
+  ],
+  "accent_color": [
+    255,
+    215,
+    0
+  ],
+  "menu_options": [
+    "New Game",
+    "Continue",
+    "Options",
+    "Quit"
+  ],
+  "version": "1.0.0-alpha",
+  "copyright": "\u00a9 2026 Twilight Elysium - KINGDOM HEARTS",
+  "music": "intro_theme",
+  "animation": "fade_in",
+  "duration_ms": 3000
+}

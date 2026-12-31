@@ -1,0 +1,25 @@
+{
+  "type": "gameover",
+  "title": "GAME OVER",
+  "subtitle": "You have fallen in battle",
+  "background_color": [
+    0,
+    0,
+    0
+  ],
+  "accent_color": [
+    255,
+    0,
+    0
+  ],
+  "message": "The darkness prevails... Try again?",
+  "options": [
+    "Retry",
+    "Load Save",
+    "Main Menu",
+    "Quit"
+  ],
+  "music": "gameover_theme",
+  "animation": "fade_to_black",
+  "duration_ms": 2000
+}

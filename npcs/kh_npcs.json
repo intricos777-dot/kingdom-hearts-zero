@@ -1,0 +1,29 @@
+{
+  "game": "Kingdom Hearts Zero",
+  "canon": "Expanded Canon",
+  "npcs": [
+    { "id": "sora", "name": "Sora", "role": "protagonist", "faction": "light", "voice": "cheerful", "health": 100, "weapons": ["kingdom_key", "keyblade"] },
+    { "id": "riku", "name": "Riku", "role": "ally_rival", "faction": "light", "voice": "serious", "health": 100, "weapons": ["soul_eater", "keyblade"] },
+    { "id": "kairi", "name": "Kairi", "role": "ally", "faction": "light", "voice": "gentle", "health": 80, "weapons": [] },
+    { "id": "donald", "name": "Donald Duck", "role": "ally", "faction": "light", "voice": "grumpy", "health": 90, "weapons": ["staff"] },
+    { "id": "goofy", "name": "Goofy", "role": "ally", "faction": "light", "voice": "goofy", "health": 120, "weapons": ["shield"] },
+    { "id": "mickey", "name": "King Mickey", "role": "ally", "faction": "light", "voice": "heroic", "health": 150, "weapons": ["kingdom_key"] },
+    { "id": "xehanort", "name": "Master Xehanort", "role": "villain", "faction": "darkness", "voice": "deep", "health": 500, "weapons": ["keyblade"] },
+    { "id": "xemnas", "name": "Xemnas", "role": "villain", "faction": "organization", "voice": "cold", "health": 400, "weapons": ["ethereal_blades"] },
+    { "id": "ansem", "name": "Ansem Seeker of Darkness", "role": "villain", "faction": "darkness", "voice": "dark", "health": 450, "weapons": ["darkness"] },
+    { "id": "maleficent", "name": "Maleficent", "role": "villain", "faction": "darkness", "voice": "evil", "health": 350, "weapons": ["magic"] },
+    { "id": "roxas", "name": "Roxas", "role": "ally", "faction": "organization", "voice": "calm", "health": 100, "weapons": ["kingdom_key", "oblivion"] },
+    { "id": "axel", "name": "Axel", "role": "ally_rival", "faction": "organization", "voice": "cool", "health": 100, "weapons": ["chakram"] },
+    { "id": "xion", "name": "Xion", "role": "ally", "faction": "organization", "voice": "quiet", "health": 100, "weapons": ["kingdom_key"] },
+    { "id": "shadow", "name": "Shadow", "role": "enemy", "faction": "darkness", "voice": "creature", "health": 20, "weapons": ["claw"] },
+    { "id": "soldier", "name": "Soldier", "role": "enemy", "faction": "darkness", "voice": "creature", "health": 40, "weapons": ["sword"] },
+    { "id": "dusk", "name": "Dusk", "role": "enemy", "faction": "organization", "voice": "silent", "health": 30, "weapons": ["lance"] },
+    { "id": "larxene", "name": "Larxene", "role": "villain", "faction": "organization", "voice": "sharp", "health": 200, "weapons": ["knife", "thunder"] },
+    { "id": "marluxia", "name": "Marluxia", "role": "villain", "faction": "organization", "voice": "calm", "health": 250, "weapons": ["scythe"] },
+    { "id": "zexion", "name": "Zexion", "role": "villain", "faction": "organization", "voice": "intellectual", "health": 200, "weapons": ["lexicon"] },
+    { "id": "hercules", "name": "Hercules", "role": "ally", "faction": "light", "voice": "heroic", "health": 200, "weapons": ["sword"] },
+    { "id": "aladdin", "name": "Aladdin", "role": "ally", "faction": "light", "voice": "adventurous", "health": 80, "weapons": ["sword"] },
+    { "id": "jasmine", "name": "Jasmine", "role": "ally", "faction": "light", "voice": "strong", "health": 60, "weapons": [] },
+    { "id": "genie", "name": "Genie", "role": "ally", "faction": "light", "voice": "comedic", "health": 300, "weapons": ["magic"] }
+  ]
+}

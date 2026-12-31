@@ -1,0 +1,29 @@
+{
+  "game": "Kingdom Hearts",
+  "engine": "Twilight Elysium",
+  "characters": [
+    {"id": "sora", "name": "Sora", "type": "player", "height": 1.6, "width": 0.35, "depth": 0.25, "model_type": "NPC_SORA", "era": "KH1", "weapon": "keyblade", "health": 100},
+    {"id": "riku", "name": "Riku", "type": "npc", "height": 1.7, "width": 0.4, "depth": 0.3, "model_type": "NPC_RIKU", "era": "KH1", "weapon": "soul_eater", "health": 120},
+    {"id": "kairi", "name": "Kairi", "type": "npc", "height": 1.55, "width": 0.35, "depth": 0.25, "model_type": "NPC_KAIRI", "era": "KH1", "weapon": "none", "health": 60},
+    {"id": "donald", "name": "Donald Duck", "type": "npc", "height": 1.0, "width": 0.4, "depth": 0.4, "model_type": "NPC_DONALD", "era": "KH1", "weapon": "staff", "health": 80},
+    {"id": "goofy", "name": "Goofy", "type": "npc", "height": 1.9, "width": 0.5, "depth": 0.4, "model_type": "NPC_GOOFY", "era": "KH1", "weapon": "shield", "health": 150},
+    {"id": "mickey", "name": "King Mickey", "type": "npc", "height": 0.9, "width": 0.35, "depth": 0.35, "model_type": "NPC_MICKEY", "era": "KH1", "weapon": "keyblade", "health": 200},
+    {"id": "aqua", "name": "Aqua", "type": "npc", "height": 1.65, "width": 0.4, "depth": 0.25, "model_type": "NPC_AQUA", "era": "KH2", "weapon": "keyblade", "health": 110},
+    {"id": "terra", "name": "Terra", "type": "npc", "height": 1.75, "width": 0.45, "depth": 0.3, "model_type": "NPC_TERRA", "era": "KH2", "weapon": "keyblade", "health": 130},
+    {"id": "ventus", "name": "Ventus", "type": "npc", "height": 1.6, "width": 0.38, "depth": 0.27, "model_type": "NPC_VENTUS", "era": "KH2", "weapon": "keyblade", "health": 100},
+    {"id": "axel", "name": "Axel", "type": "npc", "height": 1.7, "width": 0.4, "depth": 0.3, "model_type": "NPC_AXEL", "era": "KH2", "weapon": "chakrams", "health": 120},
+    {"id": "roxas", "name": "Roxas", "type": "npc", "height": 1.6, "width": 0.35, "depth": 0.25, "model_type": "NPC_ROXAS", "era": "KH2", "weapon": "keyblade", "health": 100},
+    {"id": "xion", "name": "Xion", "type": "npc", "height": 1.55, "width": 0.35, "depth": 0.25, "model_type": "NPC_XION", "era": "KH2", "weapon": "keyblade", "health": 90},
+    {"id": "maleficent", "name": "Maleficent", "type": "boss", "height": 2.5, "width": 0.8, "depth": 0.6, "model_type": "NPC_MALEFICENT", "era": "KH1", "weapon": "magic", "health": 500},
+    {"id": "ansem", "name": "Ansem", "type": "boss", "height": 1.8, "width": 0.45, "depth": 0.35, "model_type": "NPC_ANSEM", "era": "KH1", "weapon": "darkness", "health": 800},
+    {"id": "xehanort", "name": "Master Xehanort", "type": "boss", "height": 1.85, "width": 0.45, "depth": 0.35, "model_type": "NPC_XEHANORT", "era": "KH2", "weapon": "keyblade", "health": 1000},
+    {"id": "shadow", "name": "Shadow", "type": "enemy", "height": 1.2, "width": 0.5, "depth": 0.5, "model_type": "MONSTER_SHADOW", "era": "KH1", "weapon": "none", "health": 20},
+    {"id": "dusk", "name": "Dusk", "type": "enemy", "height": 1.5, "width": 0.3, "depth": 0.3, "model_type": "MONSTER_DUSK", "era": "KH2", "weapon": "none", "health": 30},
+    {"id": "creeper", "name": "Creeper", "type": "enemy", "height": 1.0, "width": 0.8, "depth": 0.8, "model_type": "MONSTER_CREEPER", "era": "KH1", "weapon": "none", "health": 25},
+    {"id": "familiar", "name": "Familiar", "type": "enemy", "height": 0.8, "width": 0.6, "depth": 0.6, "model_type": "MONSTER_FAMILIAR", "era": "KH1", "weapon": "none", "health": 15},
+    {"id": "soldier", "name": "Soldier", "type": "enemy", "height": 1.6, "width": 0.6, "depth": 0.6, "model_type": "MONSTER_SOLDIER", "era": "KH1", "weapon": "none", "health": 40},
+    {"id": "larxene", "name": "Larxene", "type": "boss", "height": 1.7, "width": 0.4, "depth": 0.3, "model_type": "MONSTER_LARXENE", "era": "KH2", "weapon": "knives", "health": 600},
+    {"id": "marluxia", "name": "Marluxia", "type": "boss", "height": 1.75, "width": 0.4, "depth": 0.3, "model_type": "MONSTER_MARLUXIA", "era": "KH2", "weapon": "scythe", "health": 700},
+    {"id": "zexion", "name": "Zexion", "type": "boss", "height": 1.6, "width": 0.4, "depth": 0.3, "model_type": "MONSTER_ZEXION", "era": "KH2", "weapon": "book", "health": 550}
+  ]
+}
