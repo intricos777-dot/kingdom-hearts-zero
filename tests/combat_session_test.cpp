@@ -17,17 +17,17 @@ int main() {
     }
 
     khz::KeybladeDB blades;
-    if (!blades.load("/home/livings/Projects/games/kingdom-hearts-zero/data/combat/keyblades.json")) {
+    if (!blades.load("/home/sin/Projects/games/kingdom-hearts-zero/data/combat/keyblades.json")) {
         std::printf("FAIL: keyblades.json\n");
         return 1;
     }
     khz::MaterialCatalog mats;
-    if (!mats.load("/home/livings/Projects/games/kingdom-hearts-zero/data/crafting/material_catalog.json")) {
+    if (!mats.load("/home/sin/Projects/games/kingdom-hearts-zero/data/crafting/material_catalog.json")) {
         std::printf("FAIL: material_catalog.json\n");
         return 1;
     }
     khz::EnemyDB enemies;
-    if (!enemies.load("/home/livings/Projects/games/kingdom-hearts-zero/data/combat/enemies.json", mats)) {
+    if (!enemies.load("/home/sin/Projects/games/kingdom-hearts-zero/data/combat/enemies.json", mats)) {
         std::printf("FAIL: enemies.json\n");
         return 1;
     }

@@ -13,15 +13,15 @@ int main() {
     if (!saves.initialize()) return 1;
 
     khz::MoogleStall stall;
-    if (!stall.load("/home/livings/Projects/games/kingdom-hearts-zero/data/crafting/material_catalog.json",
-                    "/home/livings/Projects/games/kingdom-hearts-zero/data/crafting/recipes.json",
-                    "/home/livings/Projects/games/kingdom-hearts-zero/data/crafting/moogle_stall.json")) {
+    if (!stall.load("/home/sin/Projects/games/kingdom-hearts-zero/data/crafting/material_catalog.json",
+                    "/home/sin/Projects/games/kingdom-hearts-zero/data/crafting/recipes.json",
+                    "/home/sin/Projects/games/kingdom-hearts-zero/data/crafting/moogle_stall.json")) {
         std::printf("FAIL: stall load\n");
         return 1;
     }
 
     khz::KeybladeDB blades;
-    if (!blades.load("/home/livings/Projects/games/kingdom-hearts-zero/data/combat/keyblades.json")) {
+    if (!blades.load("/home/sin/Projects/games/kingdom-hearts-zero/data/combat/keyblades.json")) {
         std::printf("FAIL: keyblades.json\n");
         return 1;
     }

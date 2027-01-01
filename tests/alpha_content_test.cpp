@@ -9,7 +9,7 @@
 // Smoke test: load the new alpha content (NPCs, areas, drive forms, doors).
 int main() {
     khz::NPCDb npcs;
-    if (!npcs.load("/home/livings/Projects/games/kingdom-hearts-zero/data/worlds/npcs.json")) {
+    if (!npcs.load("/home/sin/Projects/games/kingdom-hearts-zero/data/worlds/npcs.json")) {
         std::printf("FAIL: npcs.json\n");
         return 1;
     }
@@ -29,8 +29,8 @@ int main() {
 
     khz::AreaDb areas;
     if (!areas.load(
-            "/home/livings/Projects/games/kingdom-hearts-zero/data/worlds/kh1_areas.json",
-            "/home/livings/Projects/games/kingdom-hearts-zero/data/worlds/kh2_areas.json")) {
+            "/home/sin/Projects/games/kingdom-hearts-zero/data/worlds/kh1_areas.json",
+            "/home/sin/Projects/games/kingdom-hearts-zero/data/worlds/kh2_areas.json")) {
         std::printf("FAIL: area manifests\n");
         return 1;
     }
@@ -42,7 +42,7 @@ int main() {
     for (auto a : tt_areas) std::printf("   - %s: %s\n", a->id.c_str(), a->name.c_str());
 
     khz::DriveFormDb forms;
-    if (!forms.load("/home/livings/Projects/games/kingdom-hearts-zero/data/combat/drive_forms.json")) {
+    if (!forms.load("/home/sin/Projects/games/kingdom-hearts-zero/data/combat/drive_forms.json")) {
         std::printf("FAIL: drive_forms.json\n");
         return 1;
     }
@@ -55,7 +55,7 @@ int main() {
     std::printf("[drive_forms] available at story_progress=3: %zu\n", avail.size());
 
     khz::DoorSealLedger doors;
-    if (!doors.load("/home/livings/Projects/games/kingdom-hearts-zero/data/worlds/doors.json")) {
+    if (!doors.load("/home/sin/Projects/games/kingdom-hearts-zero/data/worlds/doors.json")) {
         std::printf("FAIL: doors.json\n");
         return 1;
     }
